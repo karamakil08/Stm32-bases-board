@@ -1,0 +1,458 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "f5fbd2e2-6d8a-4880-be91-fc75862b3927")
+	(paper "A4")
+	(title_block
+		(title "Kicad Board")
+		(date "2026-03-28")
+		(rev "0.2")
+		(company "RMS")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 156.21 80.01) (xy 166.37 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04e54265-9b31-4ba1-92d1-ab4de081a09b")
+	)
+	(wire
+		(pts
+			(xy 156.21 82.55) (xy 166.37 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c08f660-f645-468b-8181-13074795cd21")
+	)
+	(wire
+		(pts
+			(xy 156.21 77.47) (xy 166.37 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12e6c1d4-fba1-4ac9-8e8e-736acce99e52")
+	)
+	(wire
+		(pts
+			(xy 121.92 81.28) (xy 130.81 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3496b72c-ab15-4904-b26d-fdca3e8fcc1c")
+	)
+	(wire
+		(pts
+			(xy 156.21 85.09) (xy 166.37 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "907acaf0-4dea-482d-ad6c-129eb2f971ef")
+	)
+	(wire
+		(pts
+			(xy 156.21 72.39) (xy 166.37 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93d6aa95-6a8b-4a04-a865-2c9794ce19a6")
+	)
+	(wire
+		(pts
+			(xy 156.21 87.63) (xy 166.37 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f585c6-64cb-4681-b5a2-56d28096c79d")
+	)
+	(wire
+		(pts
+			(xy 156.21 74.93) (xy 166.37 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b842866b-dfce-4177-ab20-7ae00fd38f39")
+	)
+	(wire
+		(pts
+			(xy 121.92 78.74) (xy 130.81 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0aa9d9e-2141-4c2f-a925-baff11892448")
+	)
+	(sheet
+		(at 130.81 71.12)
+		(size 25.4 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3d6f321a-b511-4697-b192-d878814c055b")
+		(property "Sheetname" "MCU"
+			(at 130.81 70.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 130.81 89.4846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BOOT" input
+			(at 156.21 72.39 0)
+			(uuid "15bd8e10-68bf-430e-8495-a674de49a085")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SCL" input
+			(at 156.21 74.93 0)
+			(uuid "d2a011bb-4b73-4d25-8dee-adb16c9a5ffd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SDA" input
+			(at 156.21 77.47 0)
+			(uuid "a741e166-c183-4cdc-acc7-bc2c4886518d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWCLK" input
+			(at 156.21 80.01 0)
+			(uuid "48994100-81c1-437d-b0a5-f1b730c8ff16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWDIO" input
+			(at 156.21 82.55 0)
+			(uuid "9a7476b7-3498-4806-9cfa-04df7b183674")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX" input
+			(at 156.21 85.09 0)
+			(uuid "a5ad339b-e7bf-4f6e-b0cb-d45d36391314")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" input
+			(at 156.21 87.63 0)
+			(uuid "b7767c60-634a-4d2d-95bf-b68fde1ac06e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_MICRO+" input
+			(at 130.81 78.74 180)
+			(uuid "36194f7e-44bf-4a42-a07a-0dabd6c48d31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_MICRO-" input
+			(at 130.81 81.28 180)
+			(uuid "8c52e877-05c6-4cdb-9aea-2c088279542b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Kiicad_project"
+				(path "/f5fbd2e2-6d8a-4880-be91-fc75862b3927"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 76.2)
+		(size 16.51 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "92fba4ab-1abc-49df-aae5-6ce1e56cb26c")
+		(property "Sheetname" "USB"
+			(at 105.41 75.4884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB.kicad_sch"
+			(at 105.41 84.4046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_MICRO+" input
+			(at 121.92 78.74 0)
+			(uuid "ad3c741c-23d8-4aff-8cd8-f7df09d5f150")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_MICRO-" input
+			(at 121.92 81.28 0)
+			(uuid "1a70d94a-9989-4ef4-84b5-20efb54a3fc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Kiicad_project"
+				(path "/f5fbd2e2-6d8a-4880-be91-fc75862b3927"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 166.37 71.12)
+		(size 12.7 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c5ded09c-a961-4cd9-b837-a5e5bbed97da")
+		(property "Sheetname" "Connectors"
+			(at 166.37 70.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Connectors.kicad_sch"
+			(at 166.37 89.4846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BOOT" input
+			(at 166.37 72.39 180)
+			(uuid "bdbc60bd-76ab-42bc-a326-b3a1314046ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL" input
+			(at 166.37 74.93 180)
+			(uuid "d05f5d66-f90d-4853-829c-ced72f4543e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" input
+			(at 166.37 77.47 180)
+			(uuid "2aadae55-477d-41f6-b5f5-b8a45e276441")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWCLK" input
+			(at 166.37 80.01 180)
+			(uuid "805b2778-6011-4da6-8a30-9ac88e941b34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWDIO" input
+			(at 166.37 82.55 180)
+			(uuid "02a603b4-8057-4496-9a66-7eb79816a184")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_RX" input
+			(at 166.37 85.09 180)
+			(uuid "abd6a529-14f4-4a32-91a1-52ac6963a396")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_TX" input
+			(at 166.37 87.63 180)
+			(uuid "ebea9a5a-9adc-4ed5-8458-1bec95201eb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Kiicad_project"
+				(path "/f5fbd2e2-6d8a-4880-be91-fc75862b3927"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130.81 102.87)
+		(size 26.67 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d251335b-7bd9-4b9f-a288-6b5547c3c79d")
+		(property "Sheetname" "Power"
+			(at 130.81 102.1584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 130.81 126.3146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Kiicad_project"
+				(path "/f5fbd2e2-6d8a-4880-be91-fc75862b3927"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
